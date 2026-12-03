@@ -83,6 +83,40 @@ def button(t):
             f'font-weight:600;font-size:13.5px;border-radius:28px;border:2px solid {GOLD};">{t}</div>')
 
 
+# ---------- versão básica: sem seta, sem barra, sem linhas e caixas ----------
+SIG_OPACITY = 0.7
+
+
+def progress(i, total):
+    return ""
+
+
+def arrow():
+    return ""
+
+
+def tag(t):
+    return f'<div class="sans" style="font-size:11px;letter-spacing:1px;color:{MUTED};margin-bottom:10px;">{t}</div>'
+
+
+def row(icon, title, desc=""):
+    d = f' <span style="color:{MUTED};">({desc})</span>' if desc else ""
+    return f'<p class="sans" style="font-size:14px;line-height:1.5;color:{INK};margin:0 0 6px;">{title}{d}</p>'
+
+
+def step(n, title, desc):
+    return (f'<p class="sans" style="font-size:14px;line-height:1.5;color:{INK};margin:0 0 10px;">'
+            f'<b>{n}. {title}</b><br><span style="color:{MUTED};font-size:13px;">{desc}</span></p>')
+
+
+def note(t):
+    return f'<p class="sans" style="font-size:12.5px;line-height:1.5;color:{MUTED};margin:12px 0 0;">{t}</p>'
+
+
+def button(t):
+    return f'<p class="sans" style="font-size:15px;font-weight:700;color:{INK};margin:16px 0 0;">{t}</p>'
+
+
 def page(title, caption, slides):
     total = len(slides)
     parts = []
