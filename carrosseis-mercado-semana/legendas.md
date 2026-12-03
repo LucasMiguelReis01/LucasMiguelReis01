@@ -12,7 +12,7 @@ Fiz a conta: +1 ponto na taxa num financiamento de R$ 320 mil dá cerca de R$ 24
 
 Vai comprar imóvel nos próximos meses? Salva esse post e manda pra quem está nessa também. 🏠
 
-Me siga em @reis_imoveisofc: toda semana trago o que mudou no mercado, sem economês.
+Me siga em @reis_imoveisofc: toda semana trago o que mudou no mercado imobiliário, explicado de um jeito fácil.
 
 #mercadoimobiliario #financiamentoimobiliario #caixa #casapropria #mogidascruzes #altotiete #imoveismogi
 

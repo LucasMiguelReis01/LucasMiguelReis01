@@ -313,7 +313,7 @@ c1 = [
      + step(3, "Compare o CET, não só a taxa", "O Custo Efetivo Total inclui seguros e tarifas. É ele que mostra o preço real.")),
 
     ("center",
-     h("Notícia do mercado, explicada sem economês.", 26)
+     h("O mercado imobiliário explicado de um jeito fácil.", 26)
      + p("Toda semana eu trago o que mudou no mercado imobiliário e o que isso significa pra quem quer comprar em Mogi das Cruzes e no Alto Tietê.", 13.5)
      + button(f"Siga @{HANDLE}")),
 ]
