@@ -15,7 +15,7 @@ BODY = "#111111"     # texto corrido
 MUTED = "#444444"    # rodapés
 GOLD = "#111111"     # destaques (tudo preto)
 LINE = "#ECE7DD"     # divisórias
-SIG_OPACITY = 0.32
+SIG_OPACITY = 0.45
 
 
 def progress(i, total):
@@ -101,8 +101,8 @@ def page(title, caption, slides):
 <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 *{{box-sizing:border-box}}
-body{{margin:0;padding:24px 12px;background:#e9e6df;display:flex;justify-content:center;font-family:'Work Sans',sans-serif}}
-.serif{{font-family:'Libre Baskerville',serif}} .sans{{font-family:'Work Sans',sans-serif}}
+body{{margin:0;padding:24px 12px;background:#e9e6df;display:flex;justify-content:center;font-family:'Libre Baskerville',serif}}
+.serif{{font-family:'Libre Baskerville',serif}} .sans{{font-family:'Libre Baskerville',serif}}
 .ig-frame{{width:420px;background:#fff;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.12);overflow:hidden}}
 .ig-header{{padding:12px;font-size:13px;font-weight:600}} .ig-header small{{display:block;font-weight:400;font-size:11px;color:#888}}
 .carousel-viewport{{width:420px;height:525px;overflow:hidden;position:relative;cursor:grab;touch-action:pan-y}}
@@ -213,7 +213,7 @@ c5 = [
      + source("Fonte: Banco Central")),
 
     ("left",
-     tag("FATO 4 · A POUPANÇA SECOU E OS JUROS SOBEM")
+     tag("FATO 4 · A POUPANÇA SECOU")
      + big("R$ 60,8 bi", 50)
      + p("saíram da poupança até outubro — e ela é a principal fonte do financiamento imobiliário.", 13.5, 8)
      + p("Resultado: Bradesco, Itaú e Santander subiram os juros, e a Caixa confirmou em novembro que estuda subir também.", 13.5, 0, INK)
