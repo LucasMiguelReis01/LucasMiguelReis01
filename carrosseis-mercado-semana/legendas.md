@@ -48,3 +48,41 @@ Procurando imóvel em Mogi das Cruzes e no Alto Tietê? Me chama no direct.
 - Poupança e crédito, outubro/2026 (Abecip): https://portas.com.br/noticias/credito-imobiliario-com-recursos-da-poupanca-cresce-111-em-outubro-e-soma-r-151-bi-diz-abecip/
 - Copom mantém Selic em 13,75%: https://www.seudinheiro.com/2026/economia/copom-segura-selic-em-1375-e-interrompe-ciclo-de-cortes-nos-juros-mlim/ · https://rankia.com.br/proxima-reuniao-copom/
 - MCMV, recorde e faixas: https://www.mixvale.com.br/2026/11/23/minha-casa-minha-vida-2026-teto-de-imovel-sobe-para-r-600-mil-veja/ · https://www.mixvale.com.br/2026/11/20/minha-casa-minha-vida-2026-faixas-de-renda-e-tetos-de-imovel
+
+---
+
+# Novos carrosséis (padrão branco)
+
+## 4. Quanto você precisa ganhar
+Salva esse post e descobre quanto você precisa ganhar pra comprar seu imóvel 🏠 Comenta "SIMULAR" que eu faço a conta da sua renda.
+#financiamentoimobiliario #casapropria #mogidascruzes #altotiete #minhacasaminhavida
+
+## 5. Retrospectiva 2026
+2026 foi um ano de virada no mercado imobiliário. Qual desses 5 fatos você não sabia? Conta aqui 👇
+#mercadoimobiliario #retrospectiva2026 #minhacasaminhavida #selic #mogidascruzes #altotiete
+
+## 6. O que esperar de 2027
+O que esperar do mercado imobiliário em 2027? Juros, crédito e Minha Casa Minha Vida num só post. Salva pra consultar depois 📌
+#mercadoimobiliario #2027 #selic #financiamentoimobiliario #mogidascruzes #altotiete
+
+## 7. 5 erros que fazem o banco negar
+Financiamento negado? Na maioria das vezes é um desses 5 erros. Manda pra quem está querendo comprar 🏠
+#financiamentoimobiliario #casapropria #primeiroimovel #mogidascruzes #altotiete
+
+## 8. Aluguel ou financiamento
+Aluguel ou financiamento? Fiz a conta com um imóvel de R$ 400 mil. E você, prefere qual? Comenta 👇
+#aluguel #financiamentoimobiliario #casapropria #mogidascruzes #altotiete
+
+## 9. 4 jeitos de usar o FGTS
+Seu FGTS pode fazer muito mais do que dar entrada. Salva esse post e confere os 4 jeitos 💰
+#fgts #casapropria #financiamentoimobiliario #mogidascruzes #altotiete
+
+## 10. Terreno ou apartamento
+Terreno ou apartamento em Mogi das Cruzes? Comenta qual você escolheria 👇
+#terreno #apartamento #mogidascruzes #altotiete #reisimoveis
+
+## 11. Documentos antes de comprar
+Antes de assinar, peça esses documentos. Salva esse post pra usar na hora da compra 📄
+#documentacao #comprarimovel #segurancajuridica #mogidascruzes #altotiete
+
+Fontes novas: Focus (Selic 12,75% fim de 2027): https://www.canalrural.com.br/economia/mercado-eleva-previsao-da-selic-no-fim-de-2027-para-1275/ · Abecip (R$ 411 bi em 2026): https://mercadoeconsumo.com.br/24/08/2026/economia/abecip-eleva-projecao-de-alta-nos-financiamentos-imobiliarios-neste-ano-de-16-para-25/

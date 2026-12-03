@@ -1,6 +1,6 @@
 """Carrosséis 1 a 5 no padrão (fundo branco, fonte clássica, assinatura do Lucas quase transparente embaixo).
 
-Uso: python3 gerar_brancos.py  ->  carrossel-1 a carrossel-5 (.html)
+Uso: python3 gerar_brancos.py  ->  carrossel-1 a carrossel-11 (.html)
 Depois: node exportar.js (já inclui esses dois)
 """
 import base64
@@ -416,6 +416,281 @@ CAP1 = "A Caixa estuda subir os juros do financiamento imobiliário. Salva esse 
 CAP2 = "Selic travada em 13,75%. Compro agora ou espero? Arrasta até o final 👉"
 CAP3 = "Minha Casa Minha Vida bateu recorde: 58,6% dos lançamentos do país. Você se encaixa em alguma faixa? 👇"
 
+def cta(t, txt):
+    return ("center", h(t, 26) + p(txt, 13.5) + button(f"Siga @{HANDLE}"))
+
+
+# ===================== CARROSSEL 6 — O QUE ESPERAR DE 2027 =====================
+c6 = [
+    ("left",
+     tag("MERCADO IMOBILIÁRIO · PREVISÕES")
+     + h("O que esperar do mercado imobiliário em 2027", 30)
+     + p("Juros, crédito e Minha Casa Minha Vida: o que muda pra quem quer comprar 👉", 14)),
+
+    ("left",
+     tag("1 · JUROS")
+     + big("12,75%", 64)
+     + p("é a Selic que o mercado projeta para o fim de 2027. Hoje ela está em 13,75%.", 14, 10)
+     + p("<b>Leitura:</b> a expectativa é de queda, mas lenta. O financiamento não deve ficar barato de uma hora pra outra.", 14)
+     + source("Fonte: Boletim Focus / Banco Central (novembro de 2026)")),
+
+    ("left",
+     tag("2 · CRÉDITO")
+     + big("R$ 411 bi", 56)
+     + p("é quanto o crédito imobiliário deve fechar em 2026, alta de cerca de 25% sobre 2025.", 14, 10)
+     + p("Para 2027, a Abecip ainda não tem projeção, e o setor fala em <b>mais cautela</b>.", 14)
+     + source("Fonte: Abecip")),
+
+    ("left",
+     tag("3 · DE ONDE VEM O DINHEIRO")
+     + h("O financiamento está mudando de fonte.")
+     + p("A poupança, que sempre bancou o crédito imobiliário, está perdendo dinheiro. Os bancos passam a usar mais títulos como LCI, LIG e CRI.", 14, 10)
+     + p("<b>Na prática:</b> as taxas ficam mais ligadas aos juros do mercado. Quando a Selic cai, o financiamento tende a cair junto, e vice-versa.", 14)),
+
+    ("left",
+     tag("4 · MINHA CASA MINHA VIDA")
+     + h("O programa segue como a porta de entrada.")
+     + p("Com a Faixa 4, famílias com renda de até R$&nbsp;13&nbsp;mil podem comprar imóvel de até R$&nbsp;600&nbsp;mil.", 14, 10)
+     + p("Como o MCMV usa recursos do FGTS, ele depende menos da poupança. É a linha que tende a sentir menos a alta de juros.", 14)),
+
+    ("left",
+     tag("O QUE FAZER")
+     + h("Vai comprar em 2027?")
+     + step(1, "Organize a entrada agora", "Quanto mais você junta, menos depende dos juros.")
+     + step(2, "Veja se você se encaixa no MCMV", "Pode ser a condição mais vantajosa do ano.")
+     + step(3, "Não fique esperando o juro ideal", "Se as taxas caírem depois, dá pra levar o financiamento para outro banco (portabilidade).")),
+
+    cta("Quer se preparar para comprar em 2027?",
+        "Siga o perfil e me chama no direct. Eu te ajudo a montar o plano para o seu imóvel em Mogi das Cruzes e no Alto Tietê."),
+]
+
+# ===================== CARROSSEL 7 — 5 ERROS =====================
+c7 = [
+    ("left",
+     tag("FINANCIAMENTO IMOBILIÁRIO")
+     + h("5 erros que fazem o banco negar seu financiamento", 30)
+     + p("O 3º é o mais comum, e quase ninguém percebe 👉", 14)),
+
+    ("left",
+     tag("ERRO 1")
+     + h("Nome sujo ou score baixo")
+     + p("Dívida atrasada, protesto ou nome negativado costumam travar a aprovação logo na análise de crédito.", 14, 10)
+     + p("<b>Faça antes:</b> consulte seu CPF e negocie as pendências antes de procurar o imóvel.", 14)),
+
+    ("left",
+     tag("ERRO 2")
+     + h("Parcela acima de 30% da renda")
+     + p("Em geral, o banco só aprova se a parcela couber em até 30% da renda bruta da família.", 14, 10)
+     + p("<b>Faça antes:</b> simule e escolha um imóvel que caiba nessa conta, ou componha renda com mais alguém.", 14)),
+
+    ("left",
+     tag("ERRO 3")
+     + h("Renda que você não consegue comprovar")
+     + p("Quem é autônomo ou recebe parte por fora muitas vezes ganha o suficiente, mas não consegue provar no papel.", 14, 10)
+     + p("<b>Faça antes:</b> organize extratos, declaração de imposto de renda e pró-labore. O banco só considera o que está comprovado.", 14)),
+
+    ("left",
+     tag("ERRO 4")
+     + h("Renda já comprometida com outras dívidas")
+     + p("Parcela de carro, empréstimo e cartão entram na conta. Se boa parte da renda já está presa, sobra pouco para o imóvel.", 14, 10)
+     + p("<b>Faça antes:</b> quite ou reduza as dívidas menores antes de pedir o financiamento.", 14)),
+
+    ("left",
+     tag("ERRO 5")
+     + h("Imóvel com documentação irregular")
+     + p("Não é só você que passa pela análise: o imóvel também. Matrícula com pendência, construção não averbada ou falta de habite-se podem barrar o crédito.", 14, 10)
+     + p("<b>Faça antes:</b> peça a matrícula atualizada antes de fechar negócio.", 14)),
+
+    cta("Quer saber se seu financiamento seria aprovado?",
+        "Me chama no direct que eu te ajudo a fazer a análise antes de você ir ao banco. Siga o perfil para mais dicas."),
+]
+
+# ===================== CARROSSEL 8 — ALUGUEL x FINANCIAMENTO =====================
+c8 = [
+    ("left",
+     tag("COMPARAÇÃO")
+     + h("Aluguel ou financiamento: a conta que ninguém te mostra", 30)
+     + p("Fiz as contas com um imóvel de R$&nbsp;400&nbsp;mil 👉", 14)),
+
+    ("left",
+     tag("O CENÁRIO")
+     + h("Mesmo imóvel, duas escolhas")
+     + row("", "<b>Imóvel:</b> R$&nbsp;400&nbsp;mil")
+     + row("", "<b>Alugando:</b> cerca de 0,45% do valor por mês")
+     + row("", "<b>Comprando:</b> entrada de R$&nbsp;80&nbsp;mil e financiamento de R$&nbsp;320&nbsp;mil em 30 anos (SAC, 10,26% ao ano)")
+     + note("Simulação ilustrativa, sem TR, seguros, taxas e condomínio.")),
+
+    ("left",
+     tag("OPÇÃO A · ALUGAR")
+     + big("R$&nbsp;1.800", 56)
+     + p("por mês de aluguel, e sobe todo ano com o reajuste.", 14, 10)
+     + p("Em 30 anos, são <b>mais de R$&nbsp;648&nbsp;mil</b> pagos, sem contar os reajustes.", 14, 10)
+     + p("<b>No fim:</b> o imóvel continua sendo de outra pessoa.", 14)),
+
+    ("left",
+     tag("OPÇÃO B · FINANCIAR")
+     + big("R$&nbsp;3.504", 56)
+     + p("é a 1ª parcela. Na tabela SAC, ela cai todo mês:", 14, 8)
+     + row("", "<b>Ano 11:</b> cerca de R$&nbsp;2.630")
+     + row("", "<b>Ano 21:</b> cerca de R$&nbsp;1.760")
+     + p("<b>No fim:</b> o imóvel é seu.", 14)),
+
+    ("left",
+     tag("O VEREDITO")
+     + h("Depende do seu momento.")
+     + p("No começo, o aluguel pesa menos no bolso. Mas a parcela do financiamento cai com o tempo, enquanto o aluguel só sobe.", 14, 10)
+     + step(1, "Comprar faz sentido se…", "você vai ficar no imóvel 5 anos ou mais, tem a entrada e a parcela cabe em 30% da renda.")
+     + step(2, "Alugar faz sentido se…", "você pode mudar de cidade em breve ou ainda está juntando a entrada.")),
+
+    cta("Quer fazer essa conta com os seus números?",
+        "Me chama no direct que eu simulo com o seu aluguel e a sua renda. Siga o perfil para mais comparações como essa."),
+]
+
+# ===================== CARROSSEL 9 — FGTS =====================
+c9 = [
+    ("left",
+     tag("FGTS NA COMPRA DO IMÓVEL")
+     + h("4 jeitos de usar o FGTS para comprar seu imóvel", 30)
+     + p("O 2º e o 3º quase ninguém usa 👉", 14)),
+
+    ("left",
+     tag("JEITO 1")
+     + h("Dar de entrada")
+     + p("O uso mais conhecido: o saldo do FGTS entra como parte da entrada, ou até como o pagamento total do imóvel.", 14, 10)
+     + p("<b>Vantagem:</b> você financia menos e paga menos juros.", 14)),
+
+    ("left",
+     tag("JEITO 2")
+     + h("Amortizar o saldo devedor")
+     + p("Já financiou? Dá pra usar o FGTS para abater parte da dívida, em geral a cada 2 anos.", 14, 10)
+     + p("<b>Vantagem:</b> você escolhe reduzir o valor da parcela ou o prazo do financiamento.", 14)),
+
+    ("left",
+     tag("JEITO 3")
+     + h("Pagar parte das parcelas")
+     + p("O FGTS pode cobrir até 80% do valor de 12 parcelas seguidas.", 14, 10)
+     + p("<b>Vantagem:</b> alivia o orçamento durante um ano inteiro.", 14)),
+
+    ("left",
+     tag("JEITO 4")
+     + h("Quitar o financiamento")
+     + p("Se o saldo do FGTS for suficiente, ele pode liquidar de vez o que falta pagar.", 14, 10)
+     + p("<b>Vantagem:</b> acabou a parcela.", 14)),
+
+    ("left",
+     tag("REGRAS PRINCIPAIS")
+     + h("Quem pode usar")
+     + row("", "Pelo menos 3 anos de trabalho com carteira assinada, somando todos os empregos")
+     + row("", "Não ter outro imóvel na cidade onde mora ou trabalha")
+     + row("", "Não ter outro financiamento ativo no Sistema Financeiro da Habitação")
+     + row("", "O imóvel precisa ser residencial e para sua moradia")
+     + note("As regras completas estão no site da Caixa.")),
+
+    cta("Quer saber quanto do seu FGTS dá pra usar?",
+        "Me chama no direct que eu te ajudo a encaixar o FGTS na compra do seu imóvel em Mogi das Cruzes. Siga o perfil."),
+]
+
+# ===================== CARROSSEL 10 — TERRENO x APARTAMENTO =====================
+c10 = [
+    ("left",
+     tag("COMPARAÇÃO")
+     + h("Terreno ou apartamento: o que vale mais a pena em Mogi?", 30)
+     + p("Prós, contras e o veredito no final 👉", 14)),
+
+    ("left",
+     tag("TERRENO · PRÓS")
+     + h("Liberdade pra construir do seu jeito")
+     + row("", "Você define a planta e o tamanho da casa")
+     + row("", "Sem taxa de condomínio (fora de loteamento fechado)")
+     + row("", "Dá pra construir aos poucos, conforme o orçamento")
+     + row("", "Pode valorizar junto com o crescimento do bairro")),
+
+    ("left",
+     tag("TERRENO · CONTRAS")
+     + h("Exige tempo e planejamento")
+     + row("", "Você só mora depois que a obra termina")
+     + row("", "A obra tem custos extras: projeto, aprovação, materiais e mão de obra")
+     + row("", "Precisa de mais atenção com a documentação e com a construção")),
+
+    ("left",
+     tag("APARTAMENTO · PRÓS")
+     + h("Pronto para morar")
+     + row("", "Você muda assim que pega as chaves")
+     + row("", "Segurança e, em muitos casos, área de lazer")
+     + row("", "Financiamento mais simples e pode entrar no Minha Casa Minha Vida")),
+
+    ("left",
+     tag("APARTAMENTO · CONTRAS")
+     + h("Menos liberdade")
+     + row("", "Condomínio todo mês")
+     + row("", "Menos espaço, normalmente sem quintal")
+     + row("", "Regras do condomínio para reforma, pets e barulho")),
+
+    ("left",
+     tag("O VEREDITO")
+     + h("Depende do seu plano.")
+     + step(1, "Escolha o apartamento se…", "é sua primeira compra, você quer morar logo ou usar o MCMV.")
+     + step(2, "Escolha o terreno se…", "você tem tempo, quer a casa do seu jeito ou pensa em investir.")),
+
+    cta("Terreno ou apartamento em Mogi das Cruzes?",
+        "Eu trabalho com os dois. Me chama no direct que eu te mostro as opções que cabem no seu bolso. Siga o perfil."),
+]
+
+# ===================== CARROSSEL 11 — DOCUMENTOS =====================
+c11 = [
+    ("left",
+     tag("ANTES DE COMPRAR")
+     + h("Peça estes documentos antes de fechar negócio (ou pode perder dinheiro)", 28)
+     + p("Salva esse post para usar na hora da compra 👉", 14)),
+
+    ("left",
+     tag("DOCUMENTO 1")
+     + h("Matrícula atualizada do imóvel")
+     + p("Tirada no Cartório de Registro de Imóveis. Mostra quem é o dono de verdade e se há penhora, hipoteca ou outra pendência.", 14, 10)
+     + p("<b>Atenção:</b> peça uma recente, de no máximo 30 dias.", 14)),
+
+    ("left",
+     tag("DOCUMENTO 2")
+     + h("Certidões do vendedor")
+     + p("Certidões de ações cíveis, trabalhistas, federais e de protesto em nome de quem está vendendo.", 14, 10)
+     + p("<b>Por quê:</b> se o vendedor tiver dívidas grandes, a venda pode ser questionada na Justiça depois.", 14)),
+
+    ("left",
+     tag("DOCUMENTO 3")
+     + h("IPTU em dia")
+     + p("Peça a certidão negativa de débitos de IPTU na prefeitura.", 14, 10)
+     + p("<b>Por quê:</b> dívida de IPTU acompanha o imóvel. Se ficar atrasada, quem compra pode acabar pagando.", 14)),
+
+    ("left",
+     tag("DOCUMENTO 4")
+     + h("Condomínio quitado")
+     + p("Se for apartamento ou condomínio, peça a declaração de quitação assinada pelo síndico ou pela administradora.", 14, 10)
+     + p("<b>Por quê:</b> a dívida de condomínio também passa para o novo dono.", 14)),
+
+    ("left",
+     tag("DOCUMENTO 5")
+     + h("Habite-se ou loteamento regular")
+     + p("<b>Casa:</b> a construção precisa estar averbada na matrícula, com habite-se.", 14, 8)
+     + p("<b>Terreno:</b> confira se o loteamento está registrado e aprovado pela prefeitura.", 14, 10)
+     + p("Sem isso, o banco pode nem financiar.", 14)),
+
+    ("left",
+     tag("NÃO ESQUEÇA")
+     + h("Separe dinheiro para os custos da compra")
+     + p("Além do valor do imóvel, você paga o ITBI (imposto municipal), a escritura e o registro em cartório.", 14, 10)
+     + p("<b>Em geral:</b> reserve de 3% a 5% do valor do imóvel para essas despesas.", 14)),
+
+    cta("Quer comprar com segurança?",
+        "Na Reis Imóveis a gente confere toda a documentação antes de você assinar. Me chama no direct e siga o perfil."),
+]
+
+CAP6 = "O que esperar do mercado imobiliário em 2027? Juros, crédito e MCMV num só post. Salva pra consultar depois 📌"
+CAP7 = "Financiamento negado? Na maioria das vezes é um desses 5 erros. Manda pra quem está querendo comprar 🏠"
+CAP8 = "Aluguel ou financiamento? Fiz a conta com um imóvel de R$ 400 mil. E você, prefere qual? Comenta 👇"
+CAP9 = "Seu FGTS pode fazer muito mais do que dar entrada. Salva esse post e confere os 4 jeitos 💰"
+CAP10 = "Terreno ou apartamento em Mogi das Cruzes? Comenta qual você escolheria 👇"
+CAP11 = "Antes de assinar, peça esses documentos. Salva esse post pra usar na hora da compra 📄"
+
 CAP4 = "Salva esse post e descobre quanto você precisa ganhar pra comprar seu imóvel 🏠 Comenta “SIMULAR” que eu faço a conta da sua renda."
 CAP5 = "2026 foi um ano de virada no mercado imobiliário. Qual desses 5 fatos você não sabia? Conta aqui 👇"
 
@@ -425,6 +700,12 @@ for name, title, cap, slides in [
     ("carrossel-3-mcmv.html", "Recorde do MCMV", CAP3, c3),
     ("carrossel-4-renda.html", "Renda para Comprar", CAP4, c4),
     ("carrossel-5-retrospectiva.html", "Retrospectiva 2026", CAP5, c5),
+    ("carrossel-6-2027.html", "Mercado em 2027", CAP6, c6),
+    ("carrossel-7-erros.html", "Erros no Financiamento", CAP7, c7),
+    ("carrossel-8-aluguel.html", "Aluguel ou Financiamento", CAP8, c8),
+    ("carrossel-9-fgts.html", "FGTS na Compra", CAP9, c9),
+    ("carrossel-10-terreno-apto.html", "Terreno ou Apartamento", CAP10, c10),
+    ("carrossel-11-documentos.html", "Documentos da Compra", CAP11, c11),
 ]:
     (ROOT / name).write_text(page(title, cap, slides), encoding="utf-8")
     print("ok", name, len(slides), "slides")
