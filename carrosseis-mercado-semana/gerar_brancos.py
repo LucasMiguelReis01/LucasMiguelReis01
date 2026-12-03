@@ -10,12 +10,12 @@ ROOT = Path(__file__).parent
 SIG = "data:image/png;base64," + base64.b64encode((ROOT / "assets/assinatura.png").read_bytes()).decode()
 HANDLE = "reis_imoveisofc"
 
-INK = "#141414"      # texto principal
-BODY = "#4A4742"     # texto corrido
-MUTED = "#8C877F"    # rodapés
-GOLD = "#B8902F"     # destaque (puxa o dourado da assinatura)
+INK = "#111111"      # texto principal
+BODY = "#111111"     # texto corrido
+MUTED = "#444444"    # rodapés
+GOLD = "#111111"     # destaques (tudo preto)
 LINE = "#ECE7DD"     # divisórias
-SIG_OPACITY = 0.18
+SIG_OPACITY = 0.32
 
 
 def progress(i, total):
@@ -70,7 +70,7 @@ def step(n, title, desc):
 
 
 def note(t):
-    return (f'<div style="margin-top:12px;padding:10px 12px;border-left:3px solid {GOLD};background:#FBF8F1;border-radius:0 8px 8px 0;">'
+    return (f'<div style="margin-top:12px;padding:10px 12px;border-left:3px solid {GOLD};background:#F4F4F4;border-radius:0 8px 8px 0;">'
             f'<p class="sans" style="font-size:12px;line-height:1.45;color:{BODY};margin:0;">{t}</p></div>')
 
 
