@@ -4,7 +4,7 @@ const { chromium } = require('playwright');
 const path = require('path');
 const fs = require('fs');
 
-const FILES = ['carrossel-1-juros', 'carrossel-2-selic', 'carrossel-3-mcmv'];
+const FILES = process.argv.slice(2).length ? process.argv.slice(2) : ['carrossel-1-juros', 'carrossel-2-selic', 'carrossel-3-mcmv', 'carrossel-4-renda', 'carrossel-5-retrospectiva'];
 
 (async () => {
   const browser = await chromium.launch();
