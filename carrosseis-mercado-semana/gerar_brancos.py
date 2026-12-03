@@ -1,6 +1,6 @@
-"""Carrosséis 4 e 5 (fundo branco, fonte clássica, assinatura do Lucas quase transparente embaixo).
+"""Carrosséis 1 a 5 no padrão (fundo branco, fonte clássica, assinatura do Lucas quase transparente embaixo).
 
-Uso: python3 gerar_brancos.py  ->  carrossel-4-renda.html, carrossel-5-retrospectiva.html
+Uso: python3 gerar_brancos.py  ->  carrossel-1 a carrossel-5 (.html)
 Depois: node exportar.js (já inclui esses dois)
 """
 import base64
@@ -180,7 +180,7 @@ def faixa(valor, renda, entrada, parcela, extra=""):
 c4 = [
     ("left",
      tag("SIMULAÇÃO 2026")
-     + h("Quanto você precisa ganhar para comprar um imóvel de R$ 300, 500 ou 800 mil?", 28)
+     + h("Quanto você precisa ganhar para comprar um imóvel de R$&nbsp;300, 500 ou 800 mil?", 28)
      + p("Arrasta e descobre em qual faixa você está 👉", 14)),
 
     ("left",
@@ -198,19 +198,19 @@ c4 = [
      + row("3", "Juros de 10,26% ao ano", "taxa “a partir de” da Caixa")
      + note("Simulação ilustrativa. Não inclui TR, seguros e taxas — a parcela real pode ser um pouco maior.")),
 
-    faixa("R$ 300 MIL", "R$ 8.800", "R$ 60 mil", "R$ 2.630",
-          note("<b>Dica:</b> aqui você pode se encaixar no Minha Casa Minha Vida (Faixa 3: renda até R$ 9.600, imóvel até R$ 400 mil), com juros menores. Aí a renda exigida cai.")),
+    faixa("R$&nbsp;300 MIL", "R$&nbsp;8.800", "R$&nbsp;60&nbsp;mil", "R$&nbsp;2.630",
+          note("<b>Dica:</b> aqui você pode se encaixar no Minha Casa Minha Vida (Faixa 3: renda até R$&nbsp;9.600, imóvel até R$&nbsp;400&nbsp;mil), com juros menores. Aí a renda exigida cai.")),
 
-    faixa("R$ 500 MIL", "R$ 14.600", "R$ 100 mil", "R$ 4.380"),
+    faixa("R$&nbsp;500 MIL", "R$&nbsp;14.600", "R$&nbsp;100&nbsp;mil", "R$&nbsp;4.380"),
 
-    faixa("R$ 800 MIL", "R$ 23.400", "R$ 160 mil", "R$ 7.010"),
+    faixa("R$&nbsp;800 MIL", "R$&nbsp;23.400", "R$&nbsp;160&nbsp;mil", "R$&nbsp;7.010"),
 
     ("left",
      tag("COMO CHEGAR LÁ")
      + h("A renda não fecha? Tem saída.")
      + step(1, "Compor renda", "Some a renda do cônjuge ou de um familiar.")
      + step(2, "Dar uma entrada maior", "Use FGTS e economias para financiar menos.")
-     + step(3, "Esticar o prazo ou usar o MCMV", "Até R$ 600 mil, as condições do programa podem baixar a parcela.")),
+     + step(3, "Esticar o prazo ou usar o MCMV", "Até R$&nbsp;600&nbsp;mil, as condições do programa podem baixar a parcela.")),
 
     ("center",
      h("Quer saber o valor exato pra sua renda?", 26)
@@ -227,9 +227,9 @@ c5 = [
 
     ("left",
      tag("FATO 1 · A CLASSE MÉDIA ENTROU NO MCMV")
-     + big("R$ 600 mil", 50)
-     + p("Em março foi criada a Faixa 4: famílias com renda de até R$ 13 mil por mês podem comprar imóvel de até R$ 600 mil com as condições do programa.", 13.5, 8)
-     + p("A Faixa 3 também subiu, para imóveis de até R$ 400 mil.", 13.5, 0, INK)
+     + big("R$&nbsp;600&nbsp;mil", 50)
+     + p("Em março foi criada a Faixa 4: famílias com renda de até R$&nbsp;13&nbsp;mil por mês podem comprar imóvel de até R$&nbsp;600&nbsp;mil com as condições do programa.", 13.5, 8)
+     + p("A Faixa 3 também subiu, para imóveis de até R$&nbsp;400&nbsp;mil.", 13.5, 0, INK)
      + source("Fonte: Ministério das Cidades / Conselho Curador do FGTS")),
 
     ("left",
@@ -248,14 +248,14 @@ c5 = [
 
     ("left",
      tag("FATO 4 · A POUPANÇA SECOU")
-     + big("R$ 60,8 bi", 50)
+     + big("R$&nbsp;60,8&nbsp;bi", 50)
      + p("saíram da poupança até outubro — e ela é a principal fonte do financiamento imobiliário.", 13.5, 8)
      + p("Resultado: Bradesco, Itaú e Santander subiram os juros, e a Caixa confirmou em novembro que estuda subir também.", 13.5, 0, INK)
      + source("Fonte: Abecip / Banco Central / Caixa")),
 
     ("left",
      tag("FATO 5 · MESMO ASSIM, O CRÉDITO CRESCEU")
-     + big("R$ 15,1 bi", 50)
+     + big("R$&nbsp;15,1&nbsp;bi", 50)
      + p("em financiamentos com recursos da poupança só em outubro — alta de 11,1% sobre setembro.", 13.5, 8)
      + p("Ou seja: mesmo com juros altos, muita gente continua comprando.", 13.5, 0, INK)
      + source("Fonte: Abecip")),
@@ -266,10 +266,163 @@ c5 = [
      + button(f"Siga @{HANDLE}")),
 ]
 
+# ===================== CARROSSEL 1 — JUROS DA CAIXA =====================
+c1 = [
+    ("left",
+     tag("MERCADO IMOBILIÁRIO · NOV/2026")
+     + h("A Caixa pode subir os juros do financiamento.", 30)
+     + p("Bradesco, Itaú e Santander já subiram. Arrasta e veja o que muda no bolso de quem vai comprar imóvel 👉", 14)),
+
+    ("left",
+     tag("O QUE ACONTECEU")
+     + h("A Caixa confirmou que está estudando a alta.")
+     + row("", "<b>13 de novembro:</b> a vice-presidente de Habitação, Inês Magalhães, confirmou o estudo no balanço do 3º trimestre.")
+     + row("", "<b>Sem data e sem percentual:</b> ainda não há anúncio oficial. Por enquanto, as taxas seguem as mesmas.")
+     + row("", "<b>Por que importa:</b> a Caixa responde por cerca de 70% do financiamento habitacional do país.")
+     + source("Fonte: InfoImóveis, TV Sim Brasil (13/11/2026)")),
+
+    ("left",
+     tag("POR QUE ISSO ESTÁ ACONTECENDO")
+     + big("R$&nbsp;60,8&nbsp;bi", 52)
+     + p("saíram da poupança em 2026 (saques líquidos até outubro). Só em outubro foram R$&nbsp;7,6&nbsp;bi.", 14, 10)
+     + p("<b>Traduzindo:</b> menos dinheiro na poupança = banco precisa buscar recurso mais caro no mercado. E esse custo chega na sua parcela.", 14)
+     + source("Fonte: Abecip / Banco Central")),
+
+    ("left",
+     tag("NA PRÁTICA, QUANTO PESA?")
+     + h("+1 ponto nos juros num financiamento de R$&nbsp;320&nbsp;mil", 24)
+     + row("", "<b>Com 10,26% ao ano:</b> 1ª parcela de R$&nbsp;3.504")
+     + row("", "<b>Com 11,26% ao ano:</b> 1ª parcela de R$&nbsp;3.747")
+     + '<div style="height:8px"></div>'
+     + big("+ R$&nbsp;243", 46)
+     + p("por mês logo na primeira parcela, e cerca de <b>R$&nbsp;44&nbsp;mil a mais em juros</b> nos 30 anos.", 14)
+     + note("Simulação ilustrativa: SAC, 360 meses, sem TR, seguros e taxas.")),
+
+    ("left",
+     tag("QUEM É AFETADO")
+     + h("Nem todo mundo vai sentir igual.")
+     + row("", "<b>Financiamento SBPE (poupança):</b> é a linha em discussão, a mais usada para imóveis fora do Minha Casa Minha Vida.")
+     + row("", "<b>Minha Casa Minha Vida:</b> usa recursos do FGTS e tem taxas próprias, definidas pelo programa.")
+     + row("", "<b>Quem já assinou:</b> contrato com taxa fixa não muda. A alta vale para novos financiamentos.")),
+
+    ("left",
+     tag("O QUE FAZER AGORA")
+     + h("Vai comprar nos próximos meses?")
+     + step(1, "Simule agora", "A taxa vale a partir da assinatura do contrato. Saber seu número hoje evita surpresa.")
+     + step(2, "Organize entrada e FGTS", "Quanto maior a entrada, menos juros no total.")
+     + step(3, "Compare o CET, não só a taxa", "O Custo Efetivo Total inclui seguros e tarifas. É ele que mostra o preço real.")),
+
+    ("center",
+     h("Notícia do mercado, explicada sem economês.", 26)
+     + p("Toda semana eu trago o que mudou no mercado imobiliário e o que isso significa pra quem quer comprar em Mogi das Cruzes e no Alto Tietê.", 13.5)
+     + button(f"Siga @{HANDLE}")),
+]
+
+# ===================== CARROSSEL 2 — SELIC =====================
+c2 = [
+    ("left",
+     tag("COPOM · DECISÃO DE NOVEMBRO")
+     + big("13,75%", 72)
+     + h("A Selic parou de cair. E agora, compro ou espero?", 27)
+     + p("Arrasta pra entender o que isso muda no seu financiamento 👉", 14)),
+
+    ("left",
+     tag("O QUE ACONTECEU")
+     + h("O Banco Central pisou no freio.")
+     + row("", "<b>4 de novembro:</b> o Copom manteve a Selic em 13,75% ao ano.")
+     + row("", "<b>Fim de uma sequência:</b> interrompeu o ciclo de cortes que vinha de cinco reuniões seguidas.")
+     + row("", "<b>O motivo:</b> a expectativa de inflação subiu, para 5,2% em 2026 e 4,8% em 2027 (Boletim Focus).")
+     + source("Fonte: Seu Dinheiro / Banco Central")),
+
+    ("left",
+     tag("COMO A SELIC CHEGA NA SUA PARCELA")
+     + h("Um efeito dominó em 3 passos")
+     + step(1, "Selic alta", "O dinheiro fica mais caro para todo mundo, inclusive para os bancos.")
+     + step(2, "A poupança perde dinheiro", "As pessoas tiram dinheiro da poupança, que é a fonte do crédito imobiliário.")
+     + step(3, "O financiamento encarece", "Com menos recurso barato, os bancos sobem as taxas. É o que já está acontecendo.")),
+
+    ("left",
+     tag("ANOTE NA AGENDA")
+     + big("9 de dezembro", 44)
+     + p("Última reunião do Copom em 2026. O mercado projeta a Selic entre 13,50% e 13,75% no fim do ano, ou seja, pouca chance de alívio rápido.", 14, 10)
+     + p("<b>Leitura:</b> os juros do financiamento não devem cair de forma relevante nas próximas semanas.", 14)),
+
+    ("left",
+     tag("MITO × REALIDADE")
+     + h("“Vou esperar os juros caírem pra comprar.”", 25)
+     + row("", "<b>1. Enquanto espera, você paga aluguel.</b> Dinheiro que não vira patrimônio.")
+     + row("", "<b>2. Quando os juros caem, a procura sobe.</b> E com mais gente comprando, o preço dos imóveis tende a subir junto.")
+     + row("", "<b>3. Dá pra renegociar depois.</b> Se as taxas caírem, a portabilidade leva o financiamento para outro banco com juros menores.")),
+
+    ("center",
+     h("Quer saber o momento certo pra você?", 26)
+     + p("Cada caso é um caso. Siga o perfil e me chama no direct: eu te ajudo a fazer as contas antes de decidir.", 13.5)
+     + button(f"Siga @{HANDLE}")),
+]
+
+# ===================== CARROSSEL 3 — MCMV =====================
+c3 = [
+    ("left",
+     tag("RECORDE · 3º TRIMESTRE 2026")
+     + big("58,6%", 76)
+     + h("dos lançamentos residenciais do país são Minha Casa Minha Vida.", 25)
+     + p("O maior patamar da história do programa. Veja por que isso pode ser a sua porta de entrada 👉", 14)),
+
+    ("left",
+     tag("O QUE ISSO SIGNIFICA")
+     + h("As construtoras estão apostando em você.")
+     + p("Mais da metade dos novos imóveis do Brasil já nasce dentro das regras do MCMV. Mais oferta = mais opções de planta, bairro e preço.", 14, 10)
+     + p("<b>2.024 moradias</b> começaram a ser construídas em 12 cidades só entre 1º e 16 de novembro.", 14)
+     + source("Fonte: CBIC / levantamento divulgado em 23/11/2026")),
+
+    ("left",
+     tag("AS FAIXAS DE 2026")
+     + h("Em qual faixa você está?")
+     + row("", "<b>Faixa 1:</b> renda até R$&nbsp;3.200")
+     + row("", "<b>Faixa 2:</b> renda até R$&nbsp;5.000")
+     + row("", "<b>Faixa 3:</b> renda até R$&nbsp;9.600, imóvel até R$&nbsp;400&nbsp;mil")
+     + row("", "<b>Faixa 4:</b> renda até R$&nbsp;13.000, imóvel até R$&nbsp;600&nbsp;mil")
+     + note("Renda bruta familiar mensal.")
+     + source("Fonte: Ministério das Cidades (Portaria MCID nº 333/2026) / Conselho Curador do FGTS")),
+
+    ("left",
+     tag("A GRANDE MUDANÇA")
+     + h("A classe média entrou no programa.")
+     + big("R$&nbsp;600&nbsp;mil", 52)
+     + p("é o teto do imóvel na Faixa 4, para famílias com renda de até R$&nbsp;13&nbsp;mil por mês.", 14, 10)
+     + p("<b>Na prática:</b> apartamentos e casas que antes ficavam de fora agora podem ter as condições do programa.", 14)),
+
+    ("left",
+     tag("MAIS CONCORRÊNCIA")
+     + h("Não é mais só a Caixa.")
+     + row("", "<b>O Banco do Brasil também opera:</b> desde abril de 2026, o MCMV pode ser contratado no BB.")
+     + row("", "<b>Por que isso é bom:</b> com dois bancos disputando cliente, vale comparar condições e atendimento antes de fechar.")
+     + row("", "<b>Fora do alvo da alta:</b> o MCMV usa FGTS, não é a linha que a Caixa estuda encarecer.")),
+
+    ("left",
+     tag("CHECKLIST ANTES DE COMEÇAR")
+     + h("3 coisas pra ver hoje")
+     + step(1, "Some a renda bruta da família", "É ela que define sua faixa e o valor máximo do imóvel.")
+     + step(2, "Confira se você se enquadra", "Em geral, quem já tem imóvel residencial no nome não pode participar.")
+     + step(3, "Separe os documentos", "RG, CPF, comprovantes de renda e de residência, extrato do FGTS.")),
+
+    ("center",
+     h("Procurando imóvel em Mogi das Cruzes?", 26)
+     + p("Apartamentos, casas e terrenos de até R$&nbsp;1&nbsp;milhão no Alto Tietê. Siga o perfil e me chama no direct pra simular o seu.", 13.5)
+     + button(f"Siga @{HANDLE}")),
+]
+
+CAP1 = "A Caixa estuda subir os juros do financiamento imobiliário. Salva esse post e manda pra quem está pensando em comprar 🏠"
+CAP2 = "Selic travada em 13,75%. Compro agora ou espero? Arrasta até o final 👉"
+CAP3 = "Minha Casa Minha Vida bateu recorde: 58,6% dos lançamentos do país. Você se encaixa em alguma faixa? 👇"
+
 CAP4 = "Salva esse post e descobre quanto você precisa ganhar pra comprar seu imóvel 🏠 Comenta “SIMULAR” que eu faço a conta da sua renda."
 CAP5 = "2026 foi um ano de virada no mercado imobiliário. Qual desses 5 fatos você não sabia? Conta aqui 👇"
 
 for name, title, cap, slides in [
+    ("carrossel-1-juros.html", "Juros da Caixa", CAP1, c1),
+    ("carrossel-2-selic.html", "Selic em Pausa", CAP2, c2),
+    ("carrossel-3-mcmv.html", "Recorde do MCMV", CAP3, c3),
     ("carrossel-4-renda.html", "Renda para Comprar", CAP4, c4),
     ("carrossel-5-retrospectiva.html", "Retrospectiva 2026", CAP5, c5),
 ]:
